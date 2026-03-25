@@ -1,3 +1,2 @@
-## Hi there 
-
-I'm a junior game dev learning with Unity - currently working on a turn-based tactical combat game with strategic deckbuilding mechanics.
+Software engineer in training, game developer by passion.
+Motivated by technically challenging projects at the intersection of performance, creativity, and problem solving.
